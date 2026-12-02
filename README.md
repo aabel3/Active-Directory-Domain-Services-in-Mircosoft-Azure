@@ -6,7 +6,7 @@ A hands-on **Microsoft Azure** project that builds a small enterprise identity e
 ![Identity](https://img.shields.io/badge/Identity-Active%20Directory%20Domain%20Services-5C2D91)
 ![Networking](https://img.shields.io/badge/Networking-3%20VNets%20%7C%20Peering%20%7C%20Bastion-2E7D32)
 
-**Last updated:** Novemeber 20th, 2026
+**Last updated:** Novemeber 20, 2026
 
 ---
 
